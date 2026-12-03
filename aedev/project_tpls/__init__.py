@@ -8,4 +8,4 @@ configuration files like e.g. `.gitignore`, as well as generic project documenta
 """
 
 
-__version__ = '0.3.109'
+__version__ = '0.4.109'

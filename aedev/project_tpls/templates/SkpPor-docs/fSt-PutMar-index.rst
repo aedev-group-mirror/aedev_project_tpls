@@ -16,9 +16,10 @@ main module
 
 .. autosummary::
     :toctree: _autosummary
-    :nosignatures:
+    :signatures: none
+    :recursive:
 
-    {import_name}
+    {project_import_names}
 
 {'''
 
