@@ -1,5 +1,5 @@
-# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.3.109
-""" setup of aedev namespace /home/andi/src/aedev_project_tpls portion project_tpls: . """
+# THIS FILE IS EXCLUSIVELY MAINTAINED by the project aedev.project_tpls v0.4.109
+""" setup of aedev namespace package portion project_tpls: generic templates for Python projects. """
 import pathlib
 import sys
 from typing import Any
@@ -21,7 +21,7 @@ setup_kwargs: dict[str, Any] = {
         'Topic :: Software Development :: Libraries :: Python Modules',
         'Typing :: Typed',
     ],
-    'description': 'aedev namespace /home/andi/src/aedev_project_tpls portion project_tpls: ',
+    'description': 'aedev namespace package portion project_tpls: generic templates for Python projects',
     'extras_require': {
         'dev': [
             'aedev_aedev',
@@ -74,11 +74,11 @@ setup_kwargs: dict[str, Any] = {
             'templates/SkpPor-docs/fSt-PutMar-requirements.txt',
             'templates/SkpPor-docs/fSt-PutMar-conf.py',
             'templates/SkpPor-docs/PutMar-code-conventions.rst',
-            'templates/SkpPor-docs/fSt-PutMar-index.rst',
             'templates/SkpPor-docs/features_and_examples.rst',
-            'templates/SkpTyp-playground_tests/PutMar-conftest.py',
+            'templates/SkpPor-docs/fSt-PutMar-index.rst',
             'templates/SkpTyp-playground_tests/fSt-PutMar-requirements.txt',
             'templates/SkpTyp-playground_tests/fSt-test_{portion_name or project_name}.py',
+            'templates/SkpTyp-playground_tests/PutMar-conftest.py',
         ],
     },
     'packages': [
@@ -95,7 +95,7 @@ setup_kwargs: dict[str, Any] = {
     },
     'python_requires': '>=3.12',
     'url': 'https://gitlab.com/aedev-group/aedev_project_tpls',
-    'version': '0.4.109',
+    'version': '0.4.110',
     'zip_safe': False,
 }
 
